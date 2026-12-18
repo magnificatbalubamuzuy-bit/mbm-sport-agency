@@ -1,0 +1,11 @@
+{
+  "name": "MBMSport Agency",
+  "short_name": "MBMSport",
+  "description": "Agence de football à Kinshasa (RDC) : visibilité des joueurs, services médias pour clubs, charte éthique.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07172f",
+  "theme_color": "#07172f",
+  "lang": "fr",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
