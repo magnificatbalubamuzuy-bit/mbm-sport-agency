@@ -2,7 +2,7 @@
 <html lang="fr-CD">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
   <!-- ====== SEO principal ====== -->
   <title>MBMSport Agency | Agence de football à Kinshasa (RDC) – Visibilité des joueurs</title>
@@ -145,13 +145,15 @@
 
   <div class="loader" aria-hidden="true">
     <div class="loader-inner">
-      <div class="loader-count">0</div>
-      <div class="loader-label">MBMSport Agency · Kinshasa</div>
+      <div class="loader-pitch"><span class="loader-ballon"></span></div>
+      <div class="loader-count">0'</div>
+      <div class="loader-label">Coup d'envoi · MBMSport Agency</div>
     </div>
     <div class="loader-bar"></div>
   </div>
   <div class="grain" aria-hidden="true"></div>
   <div class="progress" aria-hidden="true"></div>
+  <div class="progress-ball" aria-hidden="true"></div>
   <div class="cursor" aria-hidden="true"></div>
   <div class="cursor-ring" aria-hidden="true"></div>
 
@@ -185,8 +187,16 @@
       <div class="hero-media">
         <img src="images/hero-stade-nuit.jpg" alt="Terrain de football éclairé par un projecteur pendant un match de nuit" width="2000" height="1333" fetchpriority="high" data-speed="-0.25">
       </div>
+      <div class="hero-pitch" aria-hidden="true"></div>
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="container hero-content">
+        <div class="scoreboard fade-up" aria-hidden="true">
+          <span class="sb-live">Live</span>
+          <span class="sb-team">MBMSport</span>
+          <span class="sb-score">1<i>-</i>0</span>
+          <span class="sb-team">Faux agents</span>
+          <span class="sb-clock">90'</span>
+        </div>
         <p class="hero-kicker">Agence de football · Kinshasa, RDC</p>
         <h1 id="titre-principal" aria-label="MBMSport Agency">
           <span class="line" aria-hidden="true"><span>MBMSport</span></span>
@@ -206,7 +216,7 @@
               <defs><path id="cercle" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs>
               <text><textPath href="#cercle">Visibilité · Éthique · Partenaires · Kinshasa ·</textPath></text>
             </svg>
-            <a href="#agence" class="ball" aria-label="Découvrir l'agence">↓</a>
+            <a href="#agence" class="ball" aria-label="Découvrir l'agence"><img src="images/ballon.svg" alt="" width="56" height="56"></a>
           </div>
         </div>
       </div>
@@ -462,11 +472,11 @@
         </ul>
         <div class="rules">
           <article class="rule do reveal">
-            <h3>Ce que nous faisons</h3>
+            <h3><span class="carton vert" aria-hidden="true"></span>Ce que nous faisons</h3>
             <p>Repérer, filmer et suivre des joueurs avec leur accord écrit ; produire des Packs Vitrine ; offrir des services médias aux clubs ; travailler avec un agent licencié FIFA qui signe et négocie.</p>
           </article>
           <article class="rule dont reveal">
-            <h3>Ce que nous ne faisons pas</h3>
+            <h3><span class="carton rouge" aria-hidden="true"></span>Ce que nous ne faisons pas</h3>
             <p>Signer un mandat de joueur, négocier un salaire ou un transfert, nous présenter comme agent, promettre un club contre de l'argent — tant que la licence FIFA n'est pas obtenue.</p>
           </article>
         </div>

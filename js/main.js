@@ -29,11 +29,14 @@ document.addEventListener("DOMContentLoaded", () => {
   };
   if (loader && !reduceMotion && !sessionStorage.getItem("mbm-loaded")) {
     const count = $(".loader-count", loader), bar = $(".loader-bar", loader);
+    const ballon = $(".loader-ballon", loader);
     let n = 0;
     const tick = setInterval(() => {
       n = Math.min(100, n + Math.ceil(Math.random() * 9));
-      count.textContent = n;
+      // Chronomètre de match : 0' → 90'
+      count.textContent = Math.round(n * 0.9) + "'";
       bar.style.width = n + "%";
+      if (ballon) ballon.style.setProperty("--p", n / 100);
       if (n >= 100) {
         clearInterval(tick);
         sessionStorage.setItem("mbm-loaded", "1");
@@ -115,6 +118,9 @@ document.addEventListener("DOMContentLoaded", () => {
   /* ---------- En-tête, progression, parallaxe, parcours horizontal ---------- */
   const header = $(".site-header");
   const progress = $(".progress");
+  const progressBall = $(".progress-ball");
+  // Parcours horizontal « épinglé » seulement sur écrans larges ET assez hauts
+  const wideScreen = window.matchMedia("(min-width: 901px) and (min-height: 601px)");
   const parallaxEls = $$("[data-speed]");
   const journey = $(".journey");
   const track = $(".journey-track");
@@ -135,7 +141,14 @@ document.addEventListener("DOMContentLoaded", () => {
       header.classList.toggle("hidden", !menuOpen && y > lastY && y > 400);
     }
     lastY = y;
-    if (progress) progress.style.transform = `scaleX(${docH > 0 ? y / docH : 0})`;
+    const ratio = docH > 0 ? clamp(y / docH, 0, 1) : 0;
+    if (progress) progress.style.transform = `scaleX(${ratio})`;
+    if (progressBall) {
+      // Le ballon roule au bout de la barre de progression
+      const x = ratio * (document.documentElement.clientWidth - 16);
+      progressBall.style.transform = `translate3d(${x}px, 0, 0) rotate(${x * 2.2}deg)`;
+      progressBall.classList.toggle("on", y > 40);
+    }
 
     if (!reduceMotion) {
       parallaxEls.forEach(el => {
@@ -145,7 +158,7 @@ document.addEventListener("DOMContentLoaded", () => {
         el.style.transform = `translate3d(0, ${offset}px, 0) scale(1.15)`;
       });
 
-      if (journey && track && window.innerWidth > 900) {
+      if (journey && track && wideScreen.matches) {
         const r = journey.getBoundingClientRect();
         const total = journey.offsetHeight - vh;
         const p = clamp(-r.top / total, 0, 1);
