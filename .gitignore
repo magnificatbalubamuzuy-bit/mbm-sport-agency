@@ -10,3 +10,7 @@ desktop.ini
 # Secrets
 .env
 .env.*
+
+# Originaux des joueurs (PDF, vidéos sources) : ne JAMAIS publier, le dépôt est public
+Vitrine des talents/
+*.pdf

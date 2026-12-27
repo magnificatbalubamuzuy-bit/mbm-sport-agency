@@ -1,0 +1,12 @@
+/* JavaScript désactivé : tout le contenu reste visible */
+.loader, .nav-toggle, .cursor, .cursor-ring, .lecteur-barre, .chapitres { display: none !important; }
+body.is-loading { overflow: auto; }
+.reveal, .fade-up, .split-line > span, .img-reveal img { opacity: 1 !important; transform: none !important; }
+.img-reveal { clip-path: none !important; }
+@media (max-width: 980px) {
+  .site-header { position: static; }
+  .header-inner { height: auto; padding: 14px 0; flex-wrap: wrap; }
+  .main-nav { position: static !important; visibility: visible !important; clip-path: none !important; height: auto !important; }
+  .main-nav ul { flex-direction: row !important; flex-wrap: wrap; padding: 0 !important; margin: 0 !important; }
+  .main-nav a:not(.btn) { font-size: 1rem !important; }
+}

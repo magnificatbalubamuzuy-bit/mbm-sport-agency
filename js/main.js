@@ -15,6 +15,8 @@ const $$ = (s, c = document) => [...c.querySelectorAll(s)];
 const clamp = (v, a, b) => Math.min(Math.max(v, a), b);
 
 document.addEventListener("DOMContentLoaded", () => {
+  // Version légère active (voir legacy.js) : ne rien animer
+  if (document.documentElement.classList.contains("basic")) return;
   /* ---------- Coordonnées ---------- */
   $$('[data-config="whatsapp"]').forEach(a => a.href = `https://wa.me/${CONTACT.whatsapp}`);
   $$('[data-config="email"]').forEach(a => { a.href = `mailto:${CONTACT.email}`; a.textContent = CONTACT.email; });

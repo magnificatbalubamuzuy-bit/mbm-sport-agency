@@ -30,5 +30,6 @@
 
 ## Pages
 - [Accueil](https://www.mbmsport-agency.com/): présentation complète, offre, charte, feuille de route, FAQ et contact
+- [Vitrine des talents](https://www.mbmsport-agency.com/vitrine/): les joueurs, avec profil, dossier et vidéo à consulter en ligne
 - [Articles](https://www.mbmsport-agency.com/blog/): le journal de MBMSport Agency
 - [Faux agents de football : 7 signes pour les reconnaître](https://www.mbmsport-agency.com/blog/reconnaitre-faux-agent-football.html): guide pour joueurs et familles, et méthode pour vérifier un agent licencié FIFA
